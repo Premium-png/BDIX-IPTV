@@ -1,13 +1,13 @@
 # IPTV Auto Update
 
-Generated: **2026-12-08T13:37:32.374270+00:00**
+Generated: **2026-12-09T15:17:56.440593+00:00**
 
 ## Summary
 
 - Final playlist entries: **811**
 - New primary channels: **0**
 - New backup streams: **0**
-- Rejected new candidates: **1154**
+- Rejected new candidates: **1153**
 - Duplicate URLs removed: **0**
 
 ## Category totals
@@ -799,7 +799,6 @@ Generated: **2026-12-08T13:37:32.374270+00:00**
 - **Otto Channel** — dead or empty stream — https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8
 - **Parole di Vita** — dead or empty stream — https://64b16f23efbee.streamlock.net/paroledivita/paroledivita/playlist.m3u8
 - **Primantenna Torino** — dead or empty stream — https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
-- **Primocanale** — dead or empty stream — https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 - **Promovideo Tv** — dead or empty stream — https://media2021.rtvweb.com/promovideo_web/promovideo/playlist.m3u8
 - **Radio Italia Cina Tv** — dead or empty stream — https://585b674743bbb.streamlock.net/9054/9054/playlist.m3u8
 - **RTI Calabria** — dead or empty stream — https://stream.ets-sistemi.it:8081/rticalabria/index.m3u8
@@ -810,9 +809,9 @@ Generated: **2026-12-08T13:37:32.374270+00:00**
 - **Tele Ischia** — dead or empty stream — https://rst.saiuzwebnetwork.it:8081/teleischia/index.m3u8
 - **Tele Molise** — dead or empty stream — http://185.202.128.1:1935/Telemolise4K/Telemolise4K/playlist.m3u8
 - **Tele Pavia** — dead or empty stream — http://wms.shared.streamshow.it:1935/telepavia/telepavia/live.m3u8
+- **Vidusdaugavas Televīzija** — dead or empty stream — https://straume.vdtv.lv/vdtv2/index.m3u8
 - **Chamber TV** — dead or empty stream — https://media02.webtvlive.eu/chd-edge/_definst_/smil:chamber_tv_hd.smil/playlist.m3u8
 - **ТВ НОВА 12** — dead or empty stream — http://151.236.247.171:8080/nova/index.m3u8
-- **Вистел** — dead or empty stream — https://live.vtv.mk/live/vtv/chunks.m3u8
 - **Frikanalen** — dead or empty stream — https://frikanalen.no/stream/index.m3u8
 - **4fun.tv Ⓢ** — dead or empty stream — https://stream.4fun.tv:8888/hls/4f_high/index.m3u8
 - **RTP2 Ⓖ** — dead or empty stream — https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
@@ -824,10 +823,8 @@ Generated: **2026-12-08T13:37:32.374270+00:00**
 - **Первый канал** — dead or empty stream — https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 - **РБК** — dead or empty stream — http://92.50.128.180/utv/1358/index.m3u8
 - **Сибирь 24** — dead or empty stream — https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
-- **Якутия 24** — dead or empty stream — https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 - **euronews** — dead or empty stream — https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
 - **Aragón TV Ⓢ** — dead or empty stream — https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8
-- **TVM 3** — dead or empty stream — http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 - **S4C Ⓖ** — dead or empty stream — https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8
 - **QVC UK Ⓢ** — dead or empty stream — https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/3/3.m3u8
 - **QVC Beauty Ⓢ** — dead or empty stream — https://qvcuk-live.akamaized.net/hls/live/2097112/qby/3/3.m3u8
@@ -1018,6 +1015,7 @@ Generated: **2026-12-08T13:37:32.374270+00:00**
 - **Prima Tv Napoli** — source group `Italy` — https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
 - **Prima Tv Sicilia** — source group `Italy` — https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 - **PrimaFREE** — source group `Italy` — https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
+- **Primocanale** — source group `Italy` — https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 - **Quarto Canale Flegreo** — source group `Italy` — http://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
 - **Radio 51 Tv** — source group `Italy` — https://59d7d6f47d7fc.streamlock.net/canale51/canale51/chunklist_w1193883900.m3u8
 - **Radio Bruno Tv** — source group `Italy` — https://router.xdevel.com/video0s975758-473/stream/playlist.m3u8
@@ -1082,7 +1080,6 @@ Generated: **2026-12-08T13:37:32.374270+00:00**
 - **EBS Plus 2 Ⓢ** — source group `Korea` — https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
 - **EBS English Ⓢ** — source group `Korea` — https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 - **ReTV** — source group `Latvia` — https://retv2132.bstrm.net/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
-- **Vidusdaugavas Televīzija** — source group `Latvia` — https://straume.vdtv.lv/vdtv2/index.m3u8
 - **LRT Lituanica** — source group `Lithuania` — https://stream-live.lrt.lt/lituanica/master.m3u8
 - **Lietuvos Rytas TV** — source group `Lithuania` — https://live.lietuvosryto.tv/live/hls/eteris.m3u8
 - **Delfi TV** — source group `Lithuania` — https://s1.dcdn.lt/live/televizija/playlist.m3u8
@@ -1114,6 +1111,7 @@ Generated: **2026-12-08T13:37:32.374270+00:00**
 - **Астрахан 24** — source group `Russia` — https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
 - **Белгород 24** — source group `Russia` — http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
 - **Ветта 24** — source group `Russia` — http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
+- **Якутия 24** — source group `Russia` — https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 - **360 Новости** — source group `Russia` — https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 - **Al Saudiya** — source group `Saudi Arabia` — https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 - **SBC Saudi Arabia** — source group `Saudi Arabia` — https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
@@ -1134,6 +1132,7 @@ Generated: **2026-12-08T13:37:32.374270+00:00**
 - **Kanal 10 Sverige** — source group `Sweden` — https://rrr.sz.xlcdn.com/?account=cn_kanal10media&file=live_transcoded&type=live&service=wowza&protocol=https&output=playlist.m3u8
 - **Di TV** — source group `Sweden` — https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
 - **Sundskanalen** — source group `Sweden` — https://stream.sundskanalen.se/live/view/index.m3u8
+- **TVM 3** — source group `Switzerland` — http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 - **Teleticino** — source group `Switzerland` — https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
 - **TRT Kurdî** — source group `Turkey` — https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 - **TRT Arabi** — source group `Turkey` — https://tv-trtarabi.medya.trt.com.tr/master.m3u8
