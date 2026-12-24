@@ -1,13 +1,13 @@
 # IPTV Auto Update
 
-Generated: **2026-12-23T09:03:12.073716+00:00**
+Generated: **2026-12-24T09:11:49.275879+00:00**
 
 ## Summary
 
-- Final playlist entries: **834**
+- Final playlist entries: **836**
 - New primary channels: **0**
-- New backup streams: **0**
-- Rejected new candidates: **1268**
+- New backup streams: **2**
+- Rejected new candidates: **1269**
 - Duplicate URLs removed: **0**
 
 ## Category totals
@@ -22,7 +22,7 @@ Generated: **2026-12-23T09:03:12.073716+00:00**
 - **Documentary & Wildlife**: 91
 - **Kids**: 76
 - **Religious**: 37
-- **Sports**: 85
+- **Sports**: 87
 - **Bangladesh Backup**: 94
 
 ## New primary channels
@@ -31,7 +31,8 @@ Generated: **2026-12-23T09:03:12.073716+00:00**
 
 ## New backup streams
 
-- None
+- **Star Sports 3 [Backup 2]** — `Sports` — https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8
+- **FOX SPORTS CRICKET [Backup 1]** — `Sports` — http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 
 ## Blocked stream imports
 
@@ -833,6 +834,7 @@ Generated: **2026-12-23T09:03:12.073716+00:00**
 - **Tapmad 9** — dead or empty stream — https://multiregion-asia-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 - **Willow Sports** — dead or empty stream — https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8
 - **Willow Sports 2** — dead or empty stream — https://tvsen7.aynaott.com/sdruntsAFfgg/index.m3u8
+- **Star Sports 2** — dead or empty stream — https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8
 - **TSN 1** — dead or empty stream — https://tvsen7.aynaott.com/tsn1/index.m3u8
 - **TSN 3** — dead or empty stream — https://tvsen7.aynaott.com/tsn3/index.m3u8
 - **Bleav Football** — dead or empty stream — https://tvsen7.aynaott.com/tsn2/index.m3u8
@@ -905,6 +907,7 @@ Generated: **2026-12-23T09:03:12.073716+00:00**
 - **Первый канал** — dead or empty stream — https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 - **РБК** — dead or empty stream — http://92.50.128.180/utv/1358/index.m3u8
 - **Сибирь 24** — dead or empty stream — https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
+- **Якутия 24** — dead or empty stream — https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 - **euronews** — dead or empty stream — https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
 - **Aragón TV Ⓢ** — dead or empty stream — https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8
 - **S4C Ⓖ** — dead or empty stream — https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8
@@ -1225,7 +1228,6 @@ Generated: **2026-12-23T09:03:12.073716+00:00**
 - **Астрахан 24** — source group `Russia` — https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
 - **Белгород 24** — source group `Russia` — http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
 - **Ветта 24** — source group `Russia` — http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
-- **Якутия 24** — source group `Russia` — https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 - **360 Новости** — source group `Russia` — https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 - **Al Saudiya** — source group `Saudi Arabia` — https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 - **SBC Saudi Arabia** — source group `Saudi Arabia` — https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
