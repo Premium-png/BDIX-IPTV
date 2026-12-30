@@ -1,13 +1,13 @@
 # IPTV Auto Update
 
-Generated: **2026-12-29T09:56:10.558342+00:00**
+Generated: **2026-12-30T09:47:32.378008+00:00**
 
 ## Summary
 
 - Final playlist entries: **837**
 - New primary channels: **0**
-- New backup streams: **1**
-- Rejected new candidates: **1271**
+- New backup streams: **0**
+- Rejected new candidates: **1266**
 - Duplicate URLs removed: **0**
 
 ## Category totals
@@ -31,23 +31,32 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 
 ## New backup streams
 
-- **TNT SPORTS 1 HD [Backup 1]** — `Sports` — https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8
+- None
 
 ## Blocked stream imports
 
+- **Jamuna TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
+- **Channel 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-24-1/index.m3u8
+- **Independent TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
+- **Islamic TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
+- **Channel S HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-s-hd-1/index.m3u8
+- **Rajdhani TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
+- **Nexus TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nexus-tv-1/index.m3u8
+- **Mohona TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
+- **Global TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/global-tv-hd-1/index.m3u8
+- **Channel 9** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-9-1/index.m3u8
+- **Bijoy TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
+- **Bangla TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-hd-1/index.m3u8
+- **Asian TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
 - **Ten Cricket HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/ten-cricket-hd-1/index.m3u8
-- **Sony Sports Ten 5 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-5-hd-1/index.m3u8
-- **Sony Sports Ten 2 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-2-hd-1/index.m3u8
 - **Sony Sports Ten 1 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-1-hd-1/index.m3u8
+- **Sony Sports Ten 2 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-2-hd-1/index.m3u8
+- **Sony Sports Ten 5 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-5-hd-1/index.m3u8
 - **Euro Sport HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/euro-sport-hd-1/index.m3u8
-- **Star News HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/star-news-hd-1/index.m3u8
 - **KBS World** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/kbs-world-1/index.m3u8
 - **NHK World** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nhk-world-1/index.m3u8
 - **CNA** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cna-1/index.m3u8
 - **CNN** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cnn-1/index.m3u8
-- **Jamuna TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
-- **Channel 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-24-1/index.m3u8
-- **Independent TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
 - **France 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/france-24-1/index.m3u8
 - **Euro News** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/euro-news-1/index.m3u8
 - **CGTN** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cgtn-1/index.m3u8
@@ -59,6 +68,7 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Zee Anmol** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-anmol-1/index.m3u8
 - **Zee Cafe HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-cafe-hd-1/index.m3u8
 - **Zee Bangla** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-1/index.m3u8
+- **Star Jalsha** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/star-jalsha-1/index.m3u8
 - **Sony Aath** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-1/index.m3u8
 - **Sony SAB HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sab-hd-1/index.m3u8
 - **Sony Entertainmaint HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-entertainmaint-hd-1/index.m3u8
@@ -67,17 +77,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **And TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/and-tv-1/index.m3u8
 - **Hum TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-1/index.m3u8
 - **Hum Sitarey** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/hum-sitarey-1/index.m3u8
-- **Islamic TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
-- **Channel 1 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-1-hd-1/index.m3u8
-- **Channel S HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-s-hd-1/index.m3u8
-- **Rajdhani TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
-- **Nexus TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nexus-tv-1/index.m3u8
-- **Mohona TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
-- **Global TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/global-tv-hd-1/index.m3u8
-- **Channel 9** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-9-1/index.m3u8
-- **Bijoy TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
-- **Bangla TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-hd-1/index.m3u8
-- **Asian TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
 - **Al Jazeera** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/al-jazeera-1/index.m3u8
 - **Cartoon Network HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cartoon-network-hd-1/index.m3u8
 - **Discovery HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/discovery-hd-1/index.m3u8
@@ -791,8 +790,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Televisa Telenovelas** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/televisa-telenovelas-1/index.m3u8
 - **SportOutdoor.tv** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sportoutdoortv-1/index.m3u8
 - **CGtv** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cgtv-1/index.m3u8
-- **Star News HD** — dynamic stream wrapper — https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=star_news&sm=.m3u8
-- **Channel 1 HD** — dynamic stream wrapper — https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8
 - **Jamuna TV** — proxy/masking or URL-shortener host — https://iptv-proxy.ahmed-bd-org.workers.dev/jamuna-tv/index.m3u8
 - **DBC News HD** — proxy/masking or URL-shortener host — https://iptv-proxy.ahmed-bd-org.workers.dev/dbc-news/index.m3u8
 - **NTV** — proxy/masking or URL-shortener host — https://iptv-proxy.ahmed-bd-org.workers.dev/ntv/index.m3u8
@@ -819,9 +816,8 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Sony Television** — dead or empty stream — https://stream.ottplus.live/live/sony_ent_sd_abr/index.m3u8
 - **Sony Sab HD** — dead or empty stream — https://stream.ottplus.bd/live/sub_hd_abr/index.m3u8
 - **Calcutta News** — dead or empty stream — https://akdnetwork.co.in/live/cnnew/index.m3u8
+- **R Plus News** — dead or empty stream — https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 - **Republic Bangla** — dead or empty stream — https://vg-republictvyupp.akamaized.net/ptnr-yuppt/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-613605/93d674ab-f7a0-404e-88b2-b4f163373dbe/0.m3u8
-- **Sangeet Bangla** — dead or empty stream — https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
-- **T Sports HD** — dead or empty stream — https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 - **Tapmad 1** — dead or empty stream — https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8|referer=https://tapmad.com/
 - **Tapmad 2** — dead or empty stream — https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 - **Tapmad 3** — dead or empty stream — https://d8j84o343a5m2.cloudfront.net/live/testtapmad4/master.m3u8
@@ -840,6 +836,7 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Bleav Football** — dead or empty stream — https://tvsen7.aynaott.com/tsn2/index.m3u8
 - **Espn** — dead or empty stream — https://tvsen7.aynaott.com/espn/index.m3u8
 - **Iran Press** — dead or empty stream — https://live.presstv.ir/hls/presstv_5_482/index.m3u8
+- **R Plus** — dead or empty stream — https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 - **Sangeet Bangla** — dead or empty stream — https://cdn-4.pishow.tv/live/1143/master.m3u8
 - **CMAC TV** — dead or empty stream — https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
 - **ShemarooTV** — dead or empty stream — https://cdn-3.pishow.tv/live/230/master.m3u8
@@ -851,7 +848,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Discovery Kids** — dead or empty stream — https://discoverfilm-discoverfilm-1-nl.samsung.wurl.tv/playlist.m3u8
 - **TV Universidad** — dead or empty stream — https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8
 - **ISTV** — dead or empty stream — https://video08.logicahost.com.br/istvnacional/srt.stream/istvnacional.m3u8
-- **City TV Ⓢ** — dead or empty stream — https://tv.city.bg/play/tshls/citytv/index.m3u8
 - **13 Entretención** — dead or empty stream — https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
 - **UCL** — dead or empty stream — https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ucl/ucl.smil/playlist.m3u8
 - **Deportes13 Ⓖ** — dead or empty stream — https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/13d/13d.smil/playlist.m3u8
@@ -866,7 +862,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Castrovillari Tv** — dead or empty stream — http://msh0062.stream.seeweb.it/live/flv:stream00.sdp/playlist.m3u8
 - **Cusano News 7** — dead or empty stream — https://router.xdevel.com/video1s975363-1596/stream/playlist.m3u8
 - **Giovanni Paolo Tv** — dead or empty stream — https://media2021.rtvweb.com/giovannipaolotv/web/chunklist_w663456797.m3u8
-- **Globus Television** — dead or empty stream — https://cdn.cubws.com/live/globus.m3u8
 - **Gold Tv** — dead or empty stream — https://streaming.softwarecreation.it/GoldTv/GoldTv/playlist.m3u8
 - **GS Channel** — dead or empty stream — https://rst.saiuzwebnetwork.it:8081/retereggio/index.m3u8
 - **Italia 7** — dead or empty stream — https://streaming.softwarecreation.it/Italia7/Italia7/playlist.m3u8
@@ -883,13 +878,11 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Primantenna Torino** — dead or empty stream — https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 - **Promovideo Tv** — dead or empty stream — https://media2021.rtvweb.com/promovideo_web/promovideo/playlist.m3u8
 - **Radio Italia Cina Tv** — dead or empty stream — https://585b674743bbb.streamlock.net/9054/9054/playlist.m3u8
-- **RTC Quarta Rete** — dead or empty stream — https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8
 - **RTI Calabria** — dead or empty stream — https://stream.ets-sistemi.it:8081/rticalabria/index.m3u8
 - **ST Europe Channel** — dead or empty stream — https://5f22d76e220e1.streamlock.net/steuropetv/steuropetv/playlist.m3u8
 - **Sardegna 1** — dead or empty stream — https://7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/live/S30721796/ZS3Xu8mn5f0J/playlist.m3u8
 - **Sesta Rete** — dead or empty stream — https://stream10.xdevel.com/video0s977089-1792/stream/playlist.m3u8
 - **T9** — dead or empty stream — https://streaming.softwarecreation.it/tnove/tnove/playlist.m3u8
-- **Tcf Tv** — dead or empty stream — https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8
 - **Tele Ischia** — dead or empty stream — https://rst.saiuzwebnetwork.it:8081/teleischia/index.m3u8
 - **Tele Molise** — dead or empty stream — http://185.202.128.1:1935/Telemolise4K/Telemolise4K/playlist.m3u8
 - **Tele Pavia** — dead or empty stream — http://wms.shared.streamshow.it:1935/telepavia/telepavia/live.m3u8
@@ -917,6 +910,7 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **QVC Extra Ⓢ** — dead or empty stream — https://qvcuk-live.akamaized.net/hls/live/2097112/qex/3/3.m3u8
 - **QVC Style Ⓢ** — dead or empty stream — https://qvcuk-live.akamaized.net/hls/live/2097112/qst/3/3.m3u8
 - **5 Kanal** — dead or empty stream — https://776067.live.tvstitch.com/stream.m3u8?m=aHR0cHM6Ly9jZG4uZHl2eWFwcC5jb20vNS1jaGFubmVsL3ZpZGVvLm0zdTg%2FdG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjQ0k2SWpKaE1EWTZOVGt3TWpveE0yTXdPakE2WlRobFlqbzJNRGM0T2pSa01qcG1OV01pTENKMWMyVnlYMkZuWlc1MElqb2lUVzk2YVd4c1lWd3ZOUzR3SUNoWGFXNWtiM2R6SUU1VUlERXdMakE3SUZkcGJqWTBPeUI0TmpRN0lISjJPakV6Tmk0d0tTQkhaV05yYjF3dk1qQXhNREF4TURFZ1JtbHlaV1p2ZUZ3dk1UTTJMakFpTENKbGVIQWlPakUzTkRFNE1UUTVPVEI5Lkllb2JDR0NtVDVOd1pKSjdzNEhLaVIzb01IZVhpQ2dnZVp5WjZ6YWxodGM%3D&channel=1&u=b048004d-9363-4406-9b23-cb12b731d6e4&gdpr_consent=%7Bgdpr_consent%7D&givn=%7Bgivn%7D
+- **Telekanal RAI** — dead or empty stream — https://stream.rai.ua/rai/stream.m3u8
 - **MBC 3** — dead or empty stream — https://shls-mbc3-prod-dub.shahid.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8
 - **MBC 5** — dead or empty stream — https://shls-mbc5-prod-dub.shahid.net/out/v1/2720564b6a4641658fdfb6884b160da2/index.m3u8
 - **Wanasah** — dead or empty stream — https://shls-wanasah-prod-dub.shahid.net/out/v1/c84ef3128e564b74a6a796e8b6287de6/index.m3u8
@@ -929,8 +923,11 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 
 ## Rejected candidates
 
-- **Sony Sports Ten 5 HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+- **Channel S HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
+- **Global TV HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
+- **Bangla TV HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 - **Sony Sports Ten 2 HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+- **Sony Sports Ten 5 HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 - **KBS World** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
 - **NHK World** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/nhk_world.m3u8
 - **CNA** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8
@@ -947,9 +944,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Sony Entertainmaint SD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a.m3u8
 - **And TV** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
 - **Hum Sitarey** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
-- **Channel S HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
-- **Global TV HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
-- **Bangla TV HD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 - **Al Jazeera** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8
 - **Ifilm** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
 - **Zing SD** — source group `` — https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
@@ -976,7 +970,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Asian** — source group `Bangladeshi` — https://mtlivestream.com/hls/asian/ytlive/index.m3u8
 - **Zee Cinema HD** — source group `Indian Hindi` — https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 - **Shemarooenterta** — source group `Indian Hindi` — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
-- **R Plus News** — source group `Indian News` — https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 - **Zee 24 Ghanta** — source group `Indian News` — https://d2dsoyvkr33m05.cloudfront.net/index_5.m3u8
 - **TV9 Bangla** — source group `Indian News` — https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 - **Aaj Tak HD** — source group `Indian News` — https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
@@ -989,7 +982,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **News Nation** — source group `News` — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
 - **India Today** — source group `News` — https://feeds.intoday.in/hltapps/api/master.m3u8
 - **OAN** — source group `News` — https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
-- **R Plus** — source group `Channels` — https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 - **Goal TV** — source group `Channels` — https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 - **TBS** — source group `Channels` — https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 - **4k Travel TV** — source group `Channels` — https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
@@ -1031,6 +1023,7 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Televizija 5** — source group `Bosnia and Herzegovina` — https://balkanmedia.dynu.net/hls/tv5web.m3u8
 - **RTV ZE Ⓢ** — source group `Bosnia and Herzegovina` — https://stream.rtvze.ba/live/123/123.m3u8
 - **TV Cultura** — source group `Brazil` — https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+- **City TV Ⓢ** — source group `Bulgaria` — https://tv.city.bg/play/tshls/citytv/index.m3u8
 - **ICI RDI** — source group `Canada` — https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
 - **ICI Télé HD Ⓖ** — source group `Canada` — https://rcavlive.akamaized.net/hls/live/696615/xcancbft/master.m3u8
 - **ICI Montreal** — source group `Canada` — https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
@@ -1110,6 +1103,7 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Deluxe 139** — source group `Italy` — https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
 - **Di.Tv 80** — source group `Italy` — https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
 - **Giornale Radio Tv** — source group `Italy` — https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
+- **Globus Television** — source group `Italy` — https://cdn.cubws.com/live/globus.m3u8
 - **GO-TV Channel** — source group `Italy` — https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
 - **Icaro Tv Rimini** — source group `Italy` — https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
 - **il61** — source group `Italy` — https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
@@ -1157,6 +1151,7 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **Rete Sole** — source group `Italy` — https://5926fc9c7c5b2.streamlock.net/9332/9332/playlist.m3u8
 - **Rete Tv Italia** — source group `Italy` — https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/playlist.m3u8
 - **Rossini Tv** — source group `Italy` — https://stream.rossinitv.it/memfs/3bca4ad7-adfc-4610-ac0e-e826743ddc57.m3u8
+- **RTC Quarta Rete** — source group `Italy` — https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8
 - **RTC Telecalabria** — source group `Italy` — https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
 - **RTL 102.5 + Plus** — source group `Italy` — https://streamcdng14-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S82929343/cAcsSu4Wecc5/chunklist_b5256000.m3u8
 - **RTM Manduria** — source group `Italy` — https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
@@ -1173,6 +1168,7 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **TRC Santeramo** — source group `Italy` — https://stream7.livinlive.it/trc/trc/playlist.m3u8
 - **TRL Tele Radio Leo** — source group `Italy` — https://5db313b643fd8.streamlock.net/TRL/TRL/playlist.m3u8
 - **TSD Tv Arezzo(Tele San Domenico)** — source group `Italy` — https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
+- **Tcf Tv** — source group `Italy` — https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8
 - **Tele Abruzzo Tv** — source group `Italy` — http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8
 - **Tele Bari** — source group `Italy` — https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8
 - **Tele Boario** — source group `Italy` — https://stream7.xdevel.com/video0s976425-1244/stream/playlist_dvr.m3u8
@@ -1265,7 +1261,6 @@ Generated: **2026-12-29T09:56:10.558342+00:00**
 - **ICTV Serialy** — source group `Ukraine` — http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8
 - **XSport Ⓢ** — source group `Ukraine` — http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 - **24 Kanal** — source group `Ukraine` — http://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
-- **Telekanal RAI** — source group `Ukraine` — https://stream.rai.ua/rai/stream.m3u8
 - **Al Arabiya Business** — source group `United Arab Emirates` — https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 - **MBC 4** — source group `United Arab Emirates` — https://mbc4-prod-dub-ak.akamaized.net/out/v1/c08681f81775496ab4afa2bac7ae7638/index.m3u8
 - **MBC Drama** — source group `United Arab Emirates` — https://mbc1-enc.edgenextcdn.net/out/v1/b0b3a0e6750d4408bb86d703d5feffd1/index.m3u8
